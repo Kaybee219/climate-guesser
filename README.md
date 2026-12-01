@@ -7,6 +7,9 @@ A map-guessing game played with weather instead of street photos. Each round sho
 **temperature**, **wind** and **daylight**. Read the clues, drop a pin, and see how close you got. The reveal
 explains what the clues were telling you.
 
+**▶ Play it: [climate-guesser.onrender.com](https://climate-guesser.onrender.com)** (free hosting: the first
+visit after a quiet spell can take about a minute to wake up).
+
 - **Clue → pin → reveal → score**, five untimed rounds, up to 25,000 points.
 - **Real data:** 35 cities on six continents, built from 30 years of ERA5 reanalysis (1991–2020) plus
   calculated sun times, all checked by an automated verification suite.
@@ -93,7 +96,7 @@ GeoGuessr.
 
 - ✅ Lint, types, 51 unit tests, 10 browser tests, dataset verification, production build.
 - ⏳ Moderated playtests: pending ([script](docs/PLAYTEST.md)).
-- ⏳ Not deployed. A Dockerfile and Fly.io config are ready ([docs/OPERATIONS.md](docs/OPERATIONS.md)).
+- ✅ Deployed on Render's free plan ([docs/OPERATIONS.md](docs/OPERATIONS.md)); Fly.io config also included.
 
 ## License
 

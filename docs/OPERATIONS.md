@@ -20,9 +20,14 @@ The app logs no answers, guesses or request bodies. Errors log only the error me
 
 ## Deploy: Render (free, used for the live demo)
 
-`render.yaml` is a Render Blueprint. In the Render dashboard choose **New → Blueprint**, connect this
-repository and apply. Render builds the `Dockerfile`, generates `SESSION_SECRET`, and redeploys on every
-push to `main`.
+Live at <https://climate-guesser.onrender.com>.
+
+`render.yaml` is a Render Blueprint. In the Render dashboard choose **New → Blueprint**, give it this
+repository and apply. Render builds the `Dockerfile` and generates `SESSION_SECRET`.
+
+The live demo was created from the public repository URL, so pushes don't redeploy it automatically. Either
+click **Manual Deploy → Deploy latest commit** on the service in Render, or connect GitHub to Render
+(Account settings → Git providers) to turn on auto-deploy.
 
 Trade-offs of the free plan: the service sleeps after ~15 minutes idle (the first request takes about a
 minute to wake it), and there is no persistent disk, so SQLite lives in `/tmp` and unfinished games are lost
@@ -42,8 +47,7 @@ curl https://<app>.fly.dev/api/health
 
 Keep `min_machines_running = 1` and a single machine: SQLite lives on that machine's volume.
 
-**Not deployed.** Public deployment needs an explicit go-ahead and a target. Remember that Open-Meteo's
-free API terms are non-commercial; the shipped data itself is CC BY 4.0 with attribution in-app.
+Remember that Open-Meteo's free API terms are non-commercial; the shipped data itself is CC BY 4.0 with attribution in-app.
 
 ## Health check
 
