@@ -1,5 +1,8 @@
 # Climate Guesser
 
+[![CI](https://github.com/Kaybee219/climate-guesser/actions/workflows/ci.yml/badge.svg)](https://github.com/Kaybee219/climate-guesser/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A map-guessing game played with weather instead of street photos. Each round shows a city's year of
 **temperature**, **wind** and **daylight**. Read the clues, drop a pin, and see how close you got. The reveal
 explains what the clues were telling you.
@@ -11,9 +14,11 @@ explains what the clues were telling you.
 - **Built to be fair:** answers stay on the server until you guess; refreshes, double taps and multiple tabs
   can't score a round twice.
 
-| Round                                                        | Reveal                                                    |
-| ------------------------------------------------------------ | --------------------------------------------------------- |
-| Temperature chart, wind and sun cards, world map with search | Answer and guess pins, distance, points, data-based notes |
+![A round in progress: temperature chart, wind and sun clues, and a pin on the world map](docs/screenshots/round.png)
+
+| The reveal                                                                                | On a phone                                                                         |
+| ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| ![Reveal showing the answer, the guess, distance and points](docs/screenshots/reveal.png) | ![Mobile layout with the clue cards and a map button](docs/screenshots/mobile.png) |
 
 ## Quick start
 
@@ -40,6 +45,7 @@ The verified dataset and city catalog are committed, so the game runs right away
 | `npm run data:catalog`                                        | Rebuild the public city catalog and basemap from Natural Earth                                      |
 | `npm run data:verify`                                         | Offline dataset verification (1,700+ checks; runs in CI)                                            |
 | `npm run data:verify-solar`                                   | Cross-check sun times against Open-Meteo (needs network)                                            |
+| `npm run screenshots`                                         | Recapture the README screenshots from a running server (see the script header)                      |
 | `npm run check`                                               | Everything CI runs except browser tests                                                             |
 
 ## How it works
@@ -88,3 +94,7 @@ GeoGuessr.
 - ✅ Lint, types, 51 unit tests, 10 browser tests, dataset verification, production build.
 - ⏳ Moderated playtests: pending ([script](docs/PLAYTEST.md)).
 - ⏳ Not deployed. A Dockerfile and Fly.io config are ready ([docs/OPERATIONS.md](docs/OPERATIONS.md)).
+
+## License
+
+Code: [MIT](LICENSE). Data keeps its own licences (see [Data attribution](#data-attribution)).
