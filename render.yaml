@@ -1,0 +1,17 @@
+# Render Blueprint: free web service built from the Dockerfile.
+# The free plan has no persistent disk, so SQLite lives in /tmp and in-progress
+# games reset when the service restarts or sleeps. See docs/OPERATIONS.md.
+services:
+  - type: web
+    name: climate-guesser
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATABASE_PATH
+        value: /tmp/climate-guesser.db
+      - key: PORT
+        value: "3000"

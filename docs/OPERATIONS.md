@@ -18,6 +18,16 @@ volume**. To scale out or use a serverless host, move `src/server/db.ts` to a ma
 
 The app logs no answers, guesses or request bodies. Errors log only the error message.
 
+## Deploy: Render (free, used for the live demo)
+
+`render.yaml` is a Render Blueprint. In the Render dashboard choose **New → Blueprint**, connect this
+repository and apply. Render builds the `Dockerfile`, generates `SESSION_SECRET`, and redeploys on every
+push to `main`.
+
+Trade-offs of the free plan: the service sleeps after ~15 minutes idle (the first request takes about a
+minute to wake it), and there is no persistent disk, so SQLite lives in `/tmp` and unfinished games are lost
+on restart. Use Fly.io (below) or a paid Render disk if that matters.
+
 ## Deploy: Fly.io (single machine + volume)
 
 A `Dockerfile` and `fly.toml` are included.
