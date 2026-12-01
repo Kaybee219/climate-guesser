@@ -1,0 +1,5292 @@
+{
+ "meta": {
+  "datasetVersion": "2026.11.1",
+  "label": "1991–2020 reanalysis averages",
+  "generatedAt": "2026-11-30T23:07:42.352Z",
+  "retrievedAt": "2026-11-30T23:05:28.101Z",
+  "baseline": {
+   "start": "1991-01-01",
+   "end": "2020-12-31"
+  },
+  "source": {
+   "provider": "Open-Meteo Historical Weather API",
+   "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+   "model": "ERA5 (ECMWF reanalysis, ~0.25° grid) via models=era5",
+   "variables": {
+    "temperature": "temperature_2m_mean",
+    "wind": "wind_speed_10m_mean"
+   },
+   "units": {
+    "temperature": "°C",
+    "wind": "km/h"
+   },
+   "localDayPolicy": "Daily values aggregated by Open-Meteo over local civil days in each city's IANA time zone (timezone=<IANA>).",
+   "elevationPolicy": "No elevation parameter sent; Open-Meteo applies its default statistical downscaling to its 90 m DEM elevation at the requested coordinates. The elevation it used is recorded per city.",
+   "license": "Data CC BY 4.0 (Open-Meteo, Copernicus ERA5). Hosted free API: non-commercial use."
+  },
+  "solar": {
+   "algorithm": "NOAA Solar Calculator equations (Meeus) with solareqns.PDF hour-angle method, 3-step event-time refinement",
+   "zenithDeg": 90.833,
+   "referenceYear": 2021,
+   "dayOfMonth": 15,
+   "timeBasis": "Local standard time (fixed standard UTC offset, no DST)"
+  },
+  "chartDomainC": [
+   -25,
+   40
+  ],
+  "fixture": false
+ },
+ "cities": [
+  {
+   "id": "lagos",
+   "name": "Lagos",
+   "country": "Nigeria",
+   "countryCode": "NG",
+   "region": "Lagos",
+   "continent": "Africa",
+   "lat": 6.455,
+   "lon": 3.3841,
+   "timeZone": "Africa/Lagos",
+   "stdOffsetMinutes": 60,
+   "coastal": true,
+   "elevationM": 9,
+   "gridLat": 6.5,
+   "gridLon": 3.5,
+   "tempC": [
+    27.11,
+    27.87,
+    28.09,
+    27.92,
+    27.41,
+    26.25,
+    25.33,
+    24.93,
+    25.44,
+    26.29,
+    27.32,
+    27.37
+   ],
+   "windKmh": [
+    10.63,
+    12.29,
+    13.31,
+    12.46,
+    10.19,
+    10.83,
+    14.21,
+    15.12,
+    12.17,
+    9.27,
+    8.88,
+    9.6
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 422.3,
+     "sunsetMin": 1129.7,
+     "daylightMin": 707.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 422.9,
+     "sunsetMin": 1138.3,
+     "daylightMin": 715.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 412.9,
+     "sunsetMin": 1137.7,
+     "daylightMin": 724.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 398.6,
+     "sunsetMin": 1134.4,
+     "daylightMin": 735.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 390.4,
+     "sunsetMin": 1135.3,
+     "daylightMin": 745
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 392.1,
+     "sunsetMin": 1141.9,
+     "daylightMin": 749.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 398.6,
+     "sunsetMin": 1146.3,
+     "daylightMin": 747.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 401.1,
+     "sunsetMin": 1140.7,
+     "daylightMin": 739.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 397,
+     "sunsetMin": 1126.1,
+     "daylightMin": 729.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 392.8,
+     "sunsetMin": 1111.5,
+     "daylightMin": 718.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 396.2,
+     "sunsetMin": 1105.9,
+     "daylightMin": 709.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 409.1,
+     "sunsetMin": 1114.3,
+     "daylightMin": 705.2
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "nairobi",
+   "name": "Nairobi",
+   "country": "Kenya",
+   "countryCode": "KE",
+   "region": "Nairobi",
+   "continent": "Africa",
+   "lat": -1.2864,
+   "lon": 36.8172,
+   "timeZone": "Africa/Nairobi",
+   "stdOffsetMinutes": 180,
+   "coastal": false,
+   "elevationM": 1671,
+   "gridLat": -1.25,
+   "gridLon": 36.75,
+   "tempC": [
+    19.96,
+    20.81,
+    20.99,
+    20.06,
+    19.1,
+    18.05,
+    17.23,
+    17.52,
+    18.68,
+    19.73,
+    19.08,
+    19.29
+   ],
+   "windKmh": [
+    10.53,
+    11.04,
+    10.85,
+    8.81,
+    7.4,
+    6.58,
+    6.72,
+    7.58,
+    9.02,
+    10.33,
+    9.98,
+    10.46
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 396.5,
+     "sunsetMin": 1127.8,
+     "daylightMin": 731.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 402.3,
+     "sunsetMin": 1131.4,
+     "daylightMin": 729.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 398.1,
+     "sunsetMin": 1125,
+     "daylightMin": 726.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 390.3,
+     "sunsetMin": 1115.1,
+     "daylightMin": 724.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 387.3,
+     "sunsetMin": 1110.9,
+     "daylightMin": 723.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 391.8,
+     "sunsetMin": 1114.7,
+     "daylightMin": 722.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 397.2,
+     "sunsetMin": 1120.3,
+     "daylightMin": 723.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 395.1,
+     "sunsetMin": 1119.3,
+     "daylightMin": 724.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 384.9,
+     "sunsetMin": 1110.9,
+     "daylightMin": 726
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 374.4,
+     "sunsetMin": 1102.6,
+     "daylightMin": 728.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 372,
+     "sunsetMin": 1102.6,
+     "daylightMin": 730.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 382,
+     "sunsetMin": 1113.9,
+     "daylightMin": 731.9
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "cape-town",
+   "name": "Cape Town",
+   "country": "South Africa",
+   "countryCode": "ZA",
+   "region": "Western Cape",
+   "continent": "Africa",
+   "lat": -33.9249,
+   "lon": 18.4241,
+   "timeZone": "Africa/Johannesburg",
+   "stdOffsetMinutes": 120,
+   "coastal": true,
+   "elevationM": 17,
+   "gridLat": -33.75,
+   "gridLon": 18.5,
+   "tempC": [
+    21.63,
+    21.67,
+    20.2,
+    17.65,
+    15.25,
+    13.19,
+    12.6,
+    12.91,
+    14.44,
+    16.8,
+    18.57,
+    20.61
+   ],
+   "windKmh": [
+    18.28,
+    17.18,
+    15.55,
+    13.25,
+    12.09,
+    12.98,
+    12.93,
+    13.39,
+    14.19,
+    15.63,
+    17.14,
+    17.49
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 351.1,
+     "sunsetMin": 1200.1,
+     "daylightMin": 849.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 381.6,
+     "sunsetMin": 1178.6,
+     "daylightMin": 797
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 405.7,
+     "sunsetMin": 1144.1,
+     "daylightMin": 738.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 429.1,
+     "sunsetMin": 1103.1,
+     "daylightMin": 674
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 451.6,
+     "sunsetMin": 1073.4,
+     "daylightMin": 621.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 469.7,
+     "sunsetMin": 1064,
+     "daylightMin": 594.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 469.2,
+     "sunsetMin": 1075.6,
+     "daylightMin": 606.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 445.2,
+     "sunsetMin": 1096.8,
+     "daylightMin": 651.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 405.5,
+     "sunsetMin": 1118,
+     "daylightMin": 712.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 364.7,
+     "sunsetMin": 1139.9,
+     "daylightMin": 775.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 334.4,
+     "sunsetMin": 1167.8,
+     "daylightMin": 833.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 329.5,
+     "sunsetMin": 1193.6,
+     "daylightMin": 864.1
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "cairo",
+   "name": "Cairo",
+   "country": "Egypt",
+   "countryCode": "EG",
+   "region": "Cairo",
+   "continent": "Africa",
+   "lat": 30.0444,
+   "lon": 31.2357,
+   "timeZone": "Africa/Cairo",
+   "stdOffsetMinutes": 120,
+   "coastal": false,
+   "elevationM": 22,
+   "gridLat": 30,
+   "gridLon": 31.25,
+   "tempC": [
+    14.09,
+    15.43,
+    18.34,
+    22.04,
+    25.89,
+    28.55,
+    29.58,
+    29.7,
+    28.09,
+    24.87,
+    19.97,
+    15.65
+   ],
+   "windKmh": [
+    11.08,
+    11.52,
+    12.46,
+    12.79,
+    12.9,
+    12.54,
+    11.29,
+    10.83,
+    11.63,
+    11.25,
+    10.54,
+    10.73
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 411.8,
+     "sunsetMin": 1037.5,
+     "daylightMin": 625.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 395,
+     "sunsetMin": 1063.8,
+     "daylightMin": 668.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 364.9,
+     "sunsetMin": 1083.4,
+     "daylightMin": 718.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 328.2,
+     "sunsetMin": 1102.4,
+     "daylightMin": 774.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 301.6,
+     "sunsetMin": 1121.6,
+     "daylightMin": 820
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 293.5,
+     "sunsetMin": 1137.8,
+     "daylightMin": 844.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 304.1,
+     "sunsetMin": 1137.8,
+     "daylightMin": 833.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 322.4,
+     "sunsetMin": 1116.2,
+     "daylightMin": 793.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 339.6,
+     "sunsetMin": 1080.4,
+     "daylightMin": 740.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 357,
+     "sunsetMin": 1044.2,
+     "daylightMin": 687.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 380.2,
+     "sunsetMin": 1018.8,
+     "daylightMin": 638.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 403.5,
+     "sunsetMin": 1017,
+     "daylightMin": 613.5
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "dakar",
+   "name": "Dakar",
+   "country": "Senegal",
+   "countryCode": "SN",
+   "region": "Dakar",
+   "continent": "Africa",
+   "lat": 14.7167,
+   "lon": -17.4677,
+   "timeZone": "Africa/Dakar",
+   "stdOffsetMinutes": 0,
+   "coastal": true,
+   "elevationM": 39,
+   "gridLat": 14.75,
+   "gridLon": -17.25,
+   "tempC": [
+    22.57,
+    22.35,
+    22.43,
+    22.31,
+    23.34,
+    25.36,
+    26.88,
+    27.34,
+    27.54,
+    27.89,
+    26.63,
+    24.28
+   ],
+   "windKmh": [
+    19.04,
+    20.6,
+    21.02,
+    21.15,
+    17.99,
+    14.26,
+    13.86,
+    12.96,
+    11.42,
+    12.74,
+    16.45,
+    17.96
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 458.8,
+     "sunsetMin": 1140.1,
+     "daylightMin": 681.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 453.9,
+     "sunsetMin": 1154.3,
+     "daylightMin": 700.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 437.4,
+     "sunsetMin": 1160.1,
+     "daylightMin": 722.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 415.9,
+     "sunsetMin": 1164,
+     "daylightMin": 748
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 401.9,
+     "sunsetMin": 1170.7,
+     "daylightMin": 768.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 400.6,
+     "sunsetMin": 1180.3,
+     "daylightMin": 779.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 408.4,
+     "sunsetMin": 1183.3,
+     "daylightMin": 774.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 415.8,
+     "sunsetMin": 1172.6,
+     "daylightMin": 756.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 418.6,
+     "sunsetMin": 1151.2,
+     "daylightMin": 732.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 421.3,
+     "sunsetMin": 1129.7,
+     "daylightMin": 708.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 431,
+     "sunsetMin": 1117.8,
+     "daylightMin": 686.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 447.2,
+     "sunsetMin": 1123,
+     "daylightMin": 675.8
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "addis-ababa",
+   "name": "Addis Ababa",
+   "country": "Ethiopia",
+   "countryCode": "ET",
+   "region": "Addis Ababa",
+   "continent": "Africa",
+   "lat": 9.03,
+   "lon": 38.74,
+   "timeZone": "Africa/Addis_Ababa",
+   "stdOffsetMinutes": 180,
+   "coastal": false,
+   "elevationM": 2444,
+   "gridLat": 9,
+   "gridLon": 38.75,
+   "tempC": [
+    14.98,
+    16.25,
+    17.14,
+    17.24,
+    17.06,
+    15.77,
+    14.61,
+    14.6,
+    14.75,
+    14.81,
+    14.65,
+    14.3
+   ],
+   "windKmh": [
+    7.46,
+    8.13,
+    8.01,
+    7.43,
+    6.67,
+    5.13,
+    5.33,
+    5.06,
+    5.25,
+    7.88,
+    8.07,
+    7.74
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 404.8,
+     "sunsetMin": 1104.2,
+     "daylightMin": 699.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 403.9,
+     "sunsetMin": 1114.6,
+     "daylightMin": 710.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 391.9,
+     "sunsetMin": 1116,
+     "daylightMin": 724.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 375.4,
+     "sunsetMin": 1114.8,
+     "daylightMin": 739.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 365.4,
+     "sunsetMin": 1117.5,
+     "daylightMin": 752.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 366.1,
+     "sunsetMin": 1125,
+     "daylightMin": 758.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 373,
+     "sunsetMin": 1129,
+     "daylightMin": 756
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 377,
+     "sunsetMin": 1121.9,
+     "daylightMin": 744.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 375.1,
+     "sunsetMin": 1105.3,
+     "daylightMin": 730.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 372.9,
+     "sunsetMin": 1088.5,
+     "daylightMin": 715.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 378.2,
+     "sunsetMin": 1080.9,
+     "daylightMin": 702.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 392.1,
+     "sunsetMin": 1088.3,
+     "daylightMin": 696.2
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "dallas",
+   "name": "Dallas",
+   "country": "United States",
+   "countryCode": "US",
+   "region": "Texas",
+   "continent": "North America",
+   "lat": 32.7767,
+   "lon": -96.797,
+   "timeZone": "America/Chicago",
+   "stdOffsetMinutes": -360,
+   "coastal": false,
+   "elevationM": 137,
+   "gridLat": 32.75,
+   "gridLon": -96.75,
+   "tempC": [
+    8.26,
+    10.59,
+    14.76,
+    19.01,
+    23.38,
+    27.56,
+    29.74,
+    29.66,
+    25.78,
+    19.89,
+    13.75,
+    9.24
+   ],
+   "windKmh": [
+    14.29,
+    14.78,
+    15.69,
+    16.41,
+    14.94,
+    13.08,
+    11.98,
+    10.58,
+    11.04,
+    13.15,
+    14.39,
+    14.07
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 449.6,
+     "sunsetMin": 1064.2,
+     "daylightMin": 614.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 430,
+     "sunsetMin": 1093,
+     "daylightMin": 663
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 397,
+     "sunsetMin": 1115.4,
+     "daylightMin": 718.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 357.2,
+     "sunsetMin": 1137.5,
+     "daylightMin": 780.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 328.1,
+     "sunsetMin": 1159.4,
+     "daylightMin": 831.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 318.8,
+     "sunsetMin": 1176.9,
+     "daylightMin": 858.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 330.2,
+     "sunsetMin": 1176,
+     "daylightMin": 845.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 350.9,
+     "sunsetMin": 1151.8,
+     "daylightMin": 801
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 371.1,
+     "sunsetMin": 1112.9,
+     "daylightMin": 741.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 391.5,
+     "sunsetMin": 1073.7,
+     "daylightMin": 682.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 417.6,
+     "sunsetMin": 1045.7,
+     "daylightMin": 628.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 442.4,
+     "sunsetMin": 1042.7,
+     "daylightMin": 600.4
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "anchorage",
+   "name": "Anchorage",
+   "country": "United States",
+   "countryCode": "US",
+   "region": "Alaska",
+   "continent": "North America",
+   "lat": 61.2181,
+   "lon": -149.9003,
+   "timeZone": "America/Anchorage",
+   "stdOffsetMinutes": -540,
+   "coastal": true,
+   "elevationM": 34,
+   "gridLat": 61.25,
+   "gridLon": -149.75,
+   "tempC": [
+    -8.01,
+    -5.44,
+    -3.41,
+    3.05,
+    8.33,
+    13.35,
+    15.52,
+    14.41,
+    9.91,
+    2.88,
+    -3.74,
+    -6.26
+   ],
+   "windKmh": [
+    6.11,
+    6.03,
+    6.01,
+    5.58,
+    5.48,
+    5.11,
+    4.8,
+    5.26,
+    6.12,
+    5.95,
+    6.19,
+    6.3
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 596.1,
+     "sunsetMin": 983,
+     "daylightMin": 386.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 520.6,
+     "sunsetMin": 1067.9,
+     "daylightMin": 547.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 435.1,
+     "sunsetMin": 1143,
+     "daylightMin": 707.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 337.3,
+     "sunsetMin": 1223.4,
+     "daylightMin": 886.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 251.2,
+     "sunsetMin": 1302.6,
+     "daylightMin": 1051.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 200.7,
+     "sunsetMin": 1360.3,
+     "daylightMin": 1159.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 232.3,
+     "sunsetMin": 1337.5,
+     "daylightMin": 1105.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 309.2,
+     "sunsetMin": 1256.9,
+     "daylightMin": 947.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 387.5,
+     "sunsetMin": 1160.2,
+     "daylightMin": 772.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 463.3,
+     "sunsetMin": 1066,
+     "daylightMin": 602.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 547,
+     "sunsetMin": 980.8,
+     "daylightMin": 433.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 609.8,
+     "sunsetMin": 940.2,
+     "daylightMin": 330.4
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "mexico-city",
+   "name": "Mexico City",
+   "country": "Mexico",
+   "countryCode": "MX",
+   "region": "Ciudad de México",
+   "continent": "North America",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "timeZone": "America/Mexico_City",
+   "stdOffsetMinutes": -360,
+   "coastal": false,
+   "elevationM": 2230,
+   "gridLat": 19.5,
+   "gridLon": -99.25,
+   "tempC": [
+    13.42,
+    15.24,
+    17.03,
+    18.65,
+    19.23,
+    18.96,
+    17.88,
+    17.92,
+    17.48,
+    16.39,
+    14.83,
+    13.78
+   ],
+   "windKmh": [
+    6.3,
+    6.65,
+    7.05,
+    6.83,
+    6.47,
+    6.16,
+    5.44,
+    5.72,
+    5.95,
+    6.35,
+    6.06,
+    5.95
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 433.4,
+     "sunsetMin": 1099,
+     "daylightMin": 665.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 424.9,
+     "sunsetMin": 1116.6,
+     "daylightMin": 691.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 404.5,
+     "sunsetMin": 1126.3,
+     "daylightMin": 721.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 378.7,
+     "sunsetMin": 1134.4,
+     "daylightMin": 755.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 361.2,
+     "sunsetMin": 1144.8,
+     "daylightMin": 783.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 358.2,
+     "sunsetMin": 1156.1,
+     "daylightMin": 798
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 366.9,
+     "sunsetMin": 1158.2,
+     "daylightMin": 791.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 377.3,
+     "sunsetMin": 1144.3,
+     "daylightMin": 767
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 384.2,
+     "sunsetMin": 1118.7,
+     "daylightMin": 734.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 391,
+     "sunsetMin": 1093.1,
+     "daylightMin": 702
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 404.7,
+     "sunsetMin": 1077.5,
+     "daylightMin": 672.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 422.9,
+     "sunsetMin": 1080.9,
+     "daylightMin": 658.1
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "miami",
+   "name": "Miami",
+   "country": "United States",
+   "countryCode": "US",
+   "region": "Florida",
+   "continent": "North America",
+   "lat": 25.7617,
+   "lon": -80.1918,
+   "timeZone": "America/New_York",
+   "stdOffsetMinutes": -300,
+   "coastal": true,
+   "elevationM": 5,
+   "gridLat": 25.75,
+   "gridLon": -80.25,
+   "tempC": [
+    20.53,
+    21.3,
+    22.27,
+    24.04,
+    25.7,
+    27.19,
+    27.94,
+    28.04,
+    27.41,
+    26,
+    23.57,
+    21.81
+   ],
+   "windKmh": [
+    17.11,
+    16.18,
+    17.01,
+    16.22,
+    14.46,
+    11.52,
+    10.89,
+    11.07,
+    12.03,
+    15.39,
+    17.04,
+    16.41
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 429,
+     "sunsetMin": 1071.9,
+     "daylightMin": 642.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 415.6,
+     "sunsetMin": 1094.4,
+     "daylightMin": 678.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 389.7,
+     "sunsetMin": 1109.8,
+     "daylightMin": 720.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 357.6,
+     "sunsetMin": 1124.2,
+     "daylightMin": 766.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 335,
+     "sunsetMin": 1139.6,
+     "daylightMin": 804.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 329.1,
+     "sunsetMin": 1153.7,
+     "daylightMin": 824.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 339,
+     "sunsetMin": 1154.4,
+     "daylightMin": 815.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 353.9,
+     "sunsetMin": 1136,
+     "daylightMin": 782.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 366.7,
+     "sunsetMin": 1104.6,
+     "daylightMin": 737.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 379.7,
+     "sunsetMin": 1072.9,
+     "daylightMin": 693.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 398.8,
+     "sunsetMin": 1051.8,
+     "daylightMin": 652.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 419.9,
+     "sunsetMin": 1052.3,
+     "daylightMin": 632.5
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "vancouver",
+   "name": "Vancouver",
+   "country": "Canada",
+   "countryCode": "CA",
+   "region": "British Columbia",
+   "continent": "North America",
+   "lat": 49.2827,
+   "lon": -123.1207,
+   "timeZone": "America/Vancouver",
+   "stdOffsetMinutes": -480,
+   "coastal": true,
+   "elevationM": 40,
+   "gridLat": 49.25,
+   "gridLon": -123,
+   "tempC": [
+    4.34,
+    5.04,
+    6.8,
+    9.56,
+    13.29,
+    15.74,
+    18.56,
+    18.56,
+    15.67,
+    10.98,
+    6.82,
+    4.29
+   ],
+   "windKmh": [
+    8.41,
+    7.85,
+    7.89,
+    7.03,
+    6.38,
+    6.36,
+    6.07,
+    5.87,
+    5.99,
+    7.22,
+    8.48,
+    8.72
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 481.9,
+     "sunsetMin": 1002.7,
+     "daylightMin": 520.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 440.7,
+     "sunsetMin": 1053.2,
+     "daylightMin": 612.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 385,
+     "sunsetMin": 1098.3,
+     "daylightMin": 713.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 320,
+     "sunsetMin": 1145.7,
+     "daylightMin": 825.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 268.6,
+     "sunsetMin": 1189.9,
+     "daylightMin": 921.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 246.3,
+     "sunsetMin": 1220.1,
+     "daylightMin": 973.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 263.7,
+     "sunsetMin": 1212.7,
+     "daylightMin": 949
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 304.7,
+     "sunsetMin": 1168,
+     "daylightMin": 863.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 349.4,
+     "sunsetMin": 1104.6,
+     "daylightMin": 755.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 394.1,
+     "sunsetMin": 1041.4,
+     "daylightMin": 647.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 443.6,
+     "sunsetMin": 990.2,
+     "daylightMin": 546.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 481.5,
+     "sunsetMin": 974.2,
+     "daylightMin": 492.6
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "montreal",
+   "name": "Montréal",
+   "country": "Canada",
+   "countryCode": "CA",
+   "region": "Québec",
+   "continent": "North America",
+   "lat": 45.5017,
+   "lon": -73.5673,
+   "timeZone": "America/Toronto",
+   "stdOffsetMinutes": -300,
+   "coastal": false,
+   "elevationM": 76,
+   "gridLat": 45.5,
+   "gridLon": -73.5,
+   "tempC": [
+    -9.47,
+    -7.96,
+    -2.02,
+    6,
+    13.68,
+    18.79,
+    21.21,
+    19.92,
+    15.4,
+    8.6,
+    1.98,
+    -5
+   ],
+   "windKmh": [
+    13.7,
+    13.5,
+    13.53,
+    13.54,
+    12.65,
+    11.73,
+    11.26,
+    10.69,
+    11.75,
+    13.31,
+    13.62,
+    13.39
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 450.4,
+     "sunsetMin": 997.7,
+     "daylightMin": 547.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 415.6,
+     "sunsetMin": 1041.8,
+     "daylightMin": 626.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 366.3,
+     "sunsetMin": 1080.6,
+     "daylightMin": 714.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 308.3,
+     "sunsetMin": 1120.9,
+     "daylightMin": 812.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 263.4,
+     "sunsetMin": 1158.6,
+     "daylightMin": 895.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 244.9,
+     "sunsetMin": 1185,
+     "daylightMin": 940.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 260.4,
+     "sunsetMin": 1179.7,
+     "daylightMin": 919.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 295.2,
+     "sunsetMin": 1141.3,
+     "daylightMin": 846
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 333,
+     "sunsetMin": 1084.8,
+     "daylightMin": 751.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 370.9,
+     "sunsetMin": 1028.3,
+     "daylightMin": 657.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 413.7,
+     "sunsetMin": 983.6,
+     "daylightMin": 570
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 447.7,
+     "sunsetMin": 971.4,
+     "daylightMin": 523.7
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "lima",
+   "name": "Lima",
+   "country": "Peru",
+   "countryCode": "PE",
+   "region": "Lima",
+   "continent": "South America",
+   "lat": -12.0464,
+   "lon": -77.0428,
+   "timeZone": "America/Lima",
+   "stdOffsetMinutes": -300,
+   "coastal": true,
+   "elevationM": 139,
+   "gridLat": -12,
+   "gridLon": -77,
+   "tempC": [
+    23.32,
+    24.04,
+    23.83,
+    22.37,
+    20.91,
+    19.82,
+    19.12,
+    18.83,
+    18.99,
+    19.47,
+    20.43,
+    21.83
+   ],
+   "windKmh": [
+    8.4,
+    7.43,
+    7.35,
+    8.17,
+    9.14,
+    9.8,
+    10.13,
+    10.32,
+    10.49,
+    10.3,
+    10.03,
+    9.26
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 355.2,
+     "sunsetMin": 1120.2,
+     "daylightMin": 765.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 367.9,
+     "sunsetMin": 1116.5,
+     "daylightMin": 748.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 371.9,
+     "sunsetMin": 1101.8,
+     "daylightMin": 729.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 373.3,
+     "sunsetMin": 1082.8,
+     "daylightMin": 709.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 377.8,
+     "sunsetMin": 1071.2,
+     "daylightMin": 693.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 386.1,
+     "sunsetMin": 1071.4,
+     "daylightMin": 685.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 389.8,
+     "sunsetMin": 1078.8,
+     "daylightMin": 689
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 381.2,
+     "sunsetMin": 1084.1,
+     "daylightMin": 702.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 362.4,
+     "sunsetMin": 1084.3,
+     "daylightMin": 721.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 343,
+     "sunsetMin": 1084.9,
+     "daylightMin": 741.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 332.7,
+     "sunsetMin": 1093.1,
+     "daylightMin": 760.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 338.6,
+     "sunsetMin": 1108.5,
+     "daylightMin": 769.9
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "buenos-aires",
+   "name": "Buenos Aires",
+   "country": "Argentina",
+   "countryCode": "AR",
+   "region": "Ciudad de Buenos Aires",
+   "continent": "South America",
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "timeZone": "America/Argentina/Buenos_Aires",
+   "stdOffsetMinutes": -180,
+   "coastal": true,
+   "elevationM": 18,
+   "gridLat": -34.5,
+   "gridLon": -58.5,
+   "tempC": [
+    23.77,
+    22.96,
+    21.3,
+    17.78,
+    14.38,
+    11.46,
+    10.42,
+    12.11,
+    13.89,
+    16.75,
+    19.7,
+    22.35
+   ],
+   "windKmh": [
+    15.7,
+    15.26,
+    15.29,
+    15.66,
+    15.34,
+    16.02,
+    16.3,
+    16.45,
+    17.33,
+    17.03,
+    16.92,
+    15.91
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 356.9,
+     "sunsetMin": 1208.9,
+     "daylightMin": 852.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 388.1,
+     "sunsetMin": 1186.6,
+     "daylightMin": 798.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 412.9,
+     "sunsetMin": 1151.2,
+     "daylightMin": 738.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 437.1,
+     "sunsetMin": 1109.3,
+     "daylightMin": 672.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 460.4,
+     "sunsetMin": 1079.1,
+     "daylightMin": 618.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 478.7,
+     "sunsetMin": 1069.5,
+     "daylightMin": 590.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 477.9,
+     "sunsetMin": 1081.4,
+     "daylightMin": 603.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 453.1,
+     "sunsetMin": 1103.2,
+     "daylightMin": 650.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 412.6,
+     "sunsetMin": 1125.2,
+     "daylightMin": 712.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 371,
+     "sunsetMin": 1148,
+     "daylightMin": 776.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 340.1,
+     "sunsetMin": 1176.7,
+     "daylightMin": 836.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 335,
+     "sunsetMin": 1202.8,
+     "daylightMin": 867.8
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "manaus",
+   "name": "Manaus",
+   "country": "Brazil",
+   "countryCode": "BR",
+   "region": "Amazonas",
+   "continent": "South America",
+   "lat": -3.119,
+   "lon": -60.0217,
+   "timeZone": "America/Manaus",
+   "stdOffsetMinutes": -240,
+   "coastal": false,
+   "elevationM": 47,
+   "gridLat": -3,
+   "gridLon": -60,
+   "tempC": [
+    26.3,
+    26.18,
+    26.21,
+    26.25,
+    26.34,
+    26.44,
+    26.64,
+    27.4,
+    27.81,
+    27.85,
+    27.45,
+    26.72
+   ],
+   "windKmh": [
+    5.48,
+    5.83,
+    5.56,
+    5.06,
+    4.82,
+    5.19,
+    5.23,
+    5.33,
+    5.14,
+    5.14,
+    4.92,
+    4.9
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 361.2,
+     "sunsetMin": 1098.1,
+     "daylightMin": 736.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 368,
+     "sunsetMin": 1100.3,
+     "daylightMin": 732.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 365.2,
+     "sunsetMin": 1092.5,
+     "daylightMin": 727.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 358.9,
+     "sunsetMin": 1081.1,
+     "daylightMin": 722.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 357.2,
+     "sunsetMin": 1075.7,
+     "daylightMin": 718.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 362.4,
+     "sunsetMin": 1079,
+     "daylightMin": 716.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 367.4,
+     "sunsetMin": 1084.8,
+     "daylightMin": 717.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 364.2,
+     "sunsetMin": 1084.8,
+     "daylightMin": 720.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 352.6,
+     "sunsetMin": 1077.8,
+     "daylightMin": 725.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 340.5,
+     "sunsetMin": 1071,
+     "daylightMin": 730.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 336.9,
+     "sunsetMin": 1072.5,
+     "daylightMin": 735.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 346.3,
+     "sunsetMin": 1084.6,
+     "daylightMin": 738.3
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "bogota",
+   "name": "Bogotá",
+   "country": "Colombia",
+   "countryCode": "CO",
+   "region": "Bogotá D.C.",
+   "continent": "South America",
+   "lat": 4.711,
+   "lon": -74.0721,
+   "timeZone": "America/Bogota",
+   "stdOffsetMinutes": -300,
+   "coastal": false,
+   "elevationM": 2557,
+   "gridLat": 4.75,
+   "gridLon": -74,
+   "tempC": [
+    15.05,
+    15.34,
+    15.26,
+    15.06,
+    14.84,
+    14.39,
+    14.04,
+    14.29,
+    14.79,
+    14.88,
+    14.88,
+    14.93
+   ],
+   "windKmh": [
+    4.98,
+    4.97,
+    4.83,
+    4.98,
+    5.7,
+    7.02,
+    7.44,
+    7.41,
+    6.51,
+    5.08,
+    4.14,
+    4.78
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 369.4,
+     "sunsetMin": 1082.3,
+     "daylightMin": 712.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 371.2,
+     "sunsetMin": 1089.7,
+     "daylightMin": 718.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 362.4,
+     "sunsetMin": 1087.7,
+     "daylightMin": 725.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 349.6,
+     "sunsetMin": 1082.9,
+     "daylightMin": 733.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 342.6,
+     "sunsetMin": 1082.7,
+     "daylightMin": 740.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 345,
+     "sunsetMin": 1088.7,
+     "daylightMin": 743.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 351.3,
+     "sunsetMin": 1093.3,
+     "daylightMin": 742
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 352.6,
+     "sunsetMin": 1088.7,
+     "daylightMin": 736.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 347.2,
+     "sunsetMin": 1075.5,
+     "daylightMin": 728.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 341.5,
+     "sunsetMin": 1062.3,
+     "daylightMin": 720.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 343.7,
+     "sunsetMin": 1058.1,
+     "daylightMin": 714.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 356,
+     "sunsetMin": 1067.3,
+     "daylightMin": 711.3
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "santiago",
+   "name": "Santiago",
+   "country": "Chile",
+   "countryCode": "CL",
+   "region": "Santiago Metropolitan",
+   "continent": "South America",
+   "lat": -33.4489,
+   "lon": -70.6693,
+   "timeZone": "America/Santiago",
+   "stdOffsetMinutes": -240,
+   "coastal": false,
+   "elevationM": 538,
+   "gridLat": -33.5,
+   "gridLon": -70.75,
+   "tempC": [
+    22.06,
+    21.38,
+    19.85,
+    16.05,
+    12.47,
+    9.58,
+    8.93,
+    10.43,
+    12.72,
+    15.32,
+    18.21,
+    20.57
+   ],
+   "windKmh": [
+    6.6,
+    6.04,
+    5.47,
+    4.96,
+    4.6,
+    4.53,
+    4.53,
+    4.72,
+    5.2,
+    5.76,
+    6.18,
+    6.59
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 348.8,
+     "sunsetMin": 1195.3,
+     "daylightMin": 846.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 378.9,
+     "sunsetMin": 1174.1,
+     "daylightMin": 795.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 402.3,
+     "sunsetMin": 1140,
+     "daylightMin": 737.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 425.2,
+     "sunsetMin": 1099.6,
+     "daylightMin": 674.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 447.2,
+     "sunsetMin": 1070.5,
+     "daylightMin": 623.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 464.9,
+     "sunsetMin": 1061.6,
+     "daylightMin": 596.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 464.4,
+     "sunsetMin": 1073.2,
+     "daylightMin": 608.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 440.6,
+     "sunsetMin": 1094,
+     "daylightMin": 653.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 401.4,
+     "sunsetMin": 1114.6,
+     "daylightMin": 713.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 361.2,
+     "sunsetMin": 1136,
+     "daylightMin": 774.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 331.6,
+     "sunsetMin": 1163.5,
+     "daylightMin": 831.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 327.3,
+     "sunsetMin": 1188.9,
+     "daylightMin": 861.6
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "reykjavik",
+   "name": "Reykjavík",
+   "country": "Iceland",
+   "countryCode": "IS",
+   "region": "Capital Region",
+   "continent": "Europe",
+   "lat": 64.1466,
+   "lon": -21.9426,
+   "timeZone": "Atlantic/Reykjavik",
+   "stdOffsetMinutes": 0,
+   "coastal": true,
+   "elevationM": 7,
+   "gridLat": 64,
+   "gridLon": -22,
+   "tempC": [
+    1.03,
+    0.93,
+    1.7,
+    4.52,
+    7.76,
+    10.69,
+    12.38,
+    11.8,
+    9.29,
+    5.58,
+    2.97,
+    1.37
+   ],
+   "windKmh": [
+    17.27,
+    17.83,
+    16.89,
+    15.93,
+    14.22,
+    12.5,
+    11.91,
+    12.94,
+    15.58,
+    15.4,
+    16.74,
+    17.15
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 654.4,
+     "sunsetMin": 980.8,
+     "daylightMin": 326.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 562.5,
+     "sunsetMin": 1082.5,
+     "daylightMin": 520
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 465.6,
+     "sunsetMin": 1169.2,
+     "daylightMin": 703.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 355.4,
+     "sunsetMin": 1262.1,
+     "daylightMin": 906.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 252.5,
+     "sunsetMin": 1358.3,
+     "daylightMin": 1105.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 177.2,
+     "sunsetMin": 1440.4,
+     "daylightMin": 1263.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 221.6,
+     "sunsetMin": 1403.7,
+     "daylightMin": 1182.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 319.4,
+     "sunsetMin": 1302.8,
+     "daylightMin": 983.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 411.2,
+     "sunsetMin": 1192.9,
+     "daylightMin": 781.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 498.5,
+     "sunsetMin": 1087.1,
+     "daylightMin": 588.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 597.2,
+     "sunsetMin": 986.8,
+     "daylightMin": 389.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 676.7,
+     "sunsetMin": 929.2,
+     "daylightMin": 252.5
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "country": "United Kingdom",
+   "countryCode": "GB",
+   "region": "England",
+   "continent": "Europe",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "timeZone": "Europe/London",
+   "stdOffsetMinutes": 0,
+   "coastal": false,
+   "elevationM": 16,
+   "gridLat": 51.5,
+   "gridLon": -0.25,
+   "tempC": [
+    5.39,
+    5.5,
+    7.33,
+    9.71,
+    12.87,
+    15.82,
+    17.89,
+    17.61,
+    15.01,
+    11.69,
+    8.16,
+    5.82
+   ],
+   "windKmh": [
+    16.97,
+    16.51,
+    15.66,
+    14.12,
+    14.04,
+    13.2,
+    12.88,
+    12.82,
+    13.43,
+    15.16,
+    15.28,
+    16.33
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 479.3,
+     "sunsetMin": 981.2,
+     "daylightMin": 501.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 434.1,
+     "sunsetMin": 1035.9,
+     "daylightMin": 601.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 374.3,
+     "sunsetMin": 1085.4,
+     "daylightMin": 711.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 304.6,
+     "sunsetMin": 1137.5,
+     "daylightMin": 833
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 248.5,
+     "sunsetMin": 1186.2,
+     "daylightMin": 937.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 222.7,
+     "sunsetMin": 1219.6,
+     "daylightMin": 996.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 241.1,
+     "sunsetMin": 1211.2,
+     "daylightMin": 970.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 286.2,
+     "sunsetMin": 1162.6,
+     "daylightMin": 876.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 335.6,
+     "sunsetMin": 1094.7,
+     "daylightMin": 759.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 384.7,
+     "sunsetMin": 1026.9,
+     "daylightMin": 642.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 438.8,
+     "sunsetMin": 970.9,
+     "daylightMin": 532.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 479.8,
+     "sunsetMin": 951.6,
+     "daylightMin": 471.7
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "moscow",
+   "name": "Moscow",
+   "country": "Russia",
+   "countryCode": "RU",
+   "region": "Moscow",
+   "continent": "Europe",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "timeZone": "Europe/Moscow",
+   "stdOffsetMinutes": 180,
+   "coastal": false,
+   "elevationM": 140,
+   "gridLat": 55.75,
+   "gridLon": 37.5,
+   "tempC": [
+    -6.88,
+    -6.61,
+    -1.48,
+    6.42,
+    13.38,
+    17.06,
+    19.38,
+    17.33,
+    11.69,
+    5.58,
+    -0.87,
+    -4.93
+   ],
+   "windKmh": [
+    14.14,
+    14.17,
+    13.81,
+    12.23,
+    12.01,
+    11.52,
+    10.64,
+    11.12,
+    12.14,
+    13.58,
+    13.59,
+    14.43
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 529.2,
+     "sunsetMin": 989.2,
+     "daylightMin": 460
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 474,
+     "sunsetMin": 1054.2,
+     "daylightMin": 580.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 404.7,
+     "sunsetMin": 1113.2,
+     "daylightMin": 708.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 324.5,
+     "sunsetMin": 1175.8,
+     "daylightMin": 851.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 257.9,
+     "sunsetMin": 1235.1,
+     "daylightMin": 977.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 224.5,
+     "sunsetMin": 1275.9,
+     "daylightMin": 1051.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 246.1,
+     "sunsetMin": 1264,
+     "daylightMin": 1018
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 301.4,
+     "sunsetMin": 1205.3,
+     "daylightMin": 903.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 361.4,
+     "sunsetMin": 1126.9,
+     "daylightMin": 765.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 420.4,
+     "sunsetMin": 1049.1,
+     "daylightMin": 628.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 485,
+     "sunsetMin": 982.6,
+     "daylightMin": 497.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 533.2,
+     "sunsetMin": 956.1,
+     "daylightMin": 422.9
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "country": "Spain",
+   "countryCode": "ES",
+   "region": "Community of Madrid",
+   "continent": "Europe",
+   "lat": 40.4168,
+   "lon": -3.7038,
+   "timeZone": "Europe/Madrid",
+   "stdOffsetMinutes": 60,
+   "coastal": false,
+   "elevationM": 666,
+   "gridLat": 40.5,
+   "gridLon": -3.75,
+   "tempC": [
+    5.45,
+    7.01,
+    10.34,
+    12.92,
+    17.17,
+    22.61,
+    26.06,
+    25.51,
+    20.71,
+    15.03,
+    9.35,
+    6.14
+   ],
+   "windKmh": [
+    7.98,
+    8.53,
+    9.09,
+    9.23,
+    8.66,
+    8.54,
+    8.61,
+    8.43,
+    7.82,
+    8.03,
+    8.19,
+    7.61
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 515.9,
+     "sunsetMin": 1093.1,
+     "daylightMin": 577.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 488.2,
+     "sunsetMin": 1130.2,
+     "daylightMin": 642.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 446.2,
+     "sunsetMin": 1161.7,
+     "daylightMin": 715.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 396.3,
+     "sunsetMin": 1193.9,
+     "daylightMin": 797.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 358.5,
+     "sunsetMin": 1224.5,
+     "daylightMin": 866
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 344,
+     "sunsetMin": 1246.8,
+     "daylightMin": 902.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 357.5,
+     "sunsetMin": 1243.8,
+     "daylightMin": 886.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 385.8,
+     "sunsetMin": 1212.1,
+     "daylightMin": 826.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 415.7,
+     "sunsetMin": 1163.6,
+     "daylightMin": 747.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 445.8,
+     "sunsetMin": 1114.7,
+     "daylightMin": 668.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 481,
+     "sunsetMin": 1077.4,
+     "daylightMin": 596.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 510.9,
+     "sunsetMin": 1069.2,
+     "daylightMin": 558.4
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "athens",
+   "name": "Athens",
+   "country": "Greece",
+   "countryCode": "GR",
+   "region": "Attica",
+   "continent": "Europe",
+   "lat": 37.9838,
+   "lon": 23.7275,
+   "timeZone": "Europe/Athens",
+   "stdOffsetMinutes": 120,
+   "coastal": true,
+   "elevationM": 92,
+   "gridLat": 38,
+   "gridLon": 23.75,
+   "tempC": [
+    9.36,
+    10.14,
+    12.47,
+    15.97,
+    21.02,
+    25.94,
+    28.29,
+    28.01,
+    23.97,
+    19.41,
+    14.73,
+    10.87
+   ],
+   "windKmh": [
+    10.29,
+    10.71,
+    10.21,
+    9.35,
+    8.85,
+    8.95,
+    10.09,
+    10.67,
+    9.29,
+    9.52,
+    9.66,
+    10.32
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 459.8,
+     "sunsetMin": 1049.6,
+     "daylightMin": 589.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 435,
+     "sunsetMin": 1083.9,
+     "daylightMin": 648.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 396.2,
+     "sunsetMin": 1112.3,
+     "daylightMin": 716.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 349.7,
+     "sunsetMin": 1141.1,
+     "daylightMin": 791.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 314.8,
+     "sunsetMin": 1168.6,
+     "daylightMin": 853.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 302,
+     "sunsetMin": 1189.4,
+     "daylightMin": 887.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 314.6,
+     "sunsetMin": 1187.2,
+     "daylightMin": 872.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 340.3,
+     "sunsetMin": 1158.2,
+     "daylightMin": 818
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 366.9,
+     "sunsetMin": 1113,
+     "daylightMin": 746.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 393.6,
+     "sunsetMin": 1067.4,
+     "daylightMin": 673.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 425.7,
+     "sunsetMin": 1033.2,
+     "daylightMin": 607.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 453.9,
+     "sunsetMin": 1026.7,
+     "daylightMin": 572.8
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "tromso",
+   "name": "Tromsø",
+   "country": "Norway",
+   "countryCode": "NO",
+   "region": "Troms",
+   "continent": "Europe",
+   "lat": 69.6492,
+   "lon": 18.9553,
+   "timeZone": "Europe/Oslo",
+   "stdOffsetMinutes": 60,
+   "coastal": true,
+   "elevationM": 16,
+   "gridLat": 69.75,
+   "gridLon": 19,
+   "tempC": [
+    -5.7,
+    -5.48,
+    -2.66,
+    1.68,
+    6.71,
+    10.68,
+    13.84,
+    12.88,
+    9.25,
+    3.47,
+    -1.11,
+    -3.91
+   ],
+   "windKmh": [
+    10.69,
+    10.29,
+    9.95,
+    8.83,
+    9.06,
+    9.03,
+    8.12,
+    8.03,
+    8.85,
+    9.1,
+    9.47,
+    10.33
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 685.2,
+     "sunsetMin": 742.9,
+     "daylightMin": 57.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 494.1,
+     "sunsetMin": 944,
+     "daylightMin": 449.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 365.6,
+     "sunsetMin": 1062.5,
+     "daylightMin": 696.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 222,
+     "sunsetMin": 1189.4,
+     "daylightMin": 967.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 41,
+     "sunsetMin": 1371.1,
+     "daylightMin": 1330
+    },
+    {
+     "state": "polar_day",
+     "sunriseMin": null,
+     "sunsetMin": null,
+     "daylightMin": 1440
+    },
+    {
+     "state": "polar_day",
+     "sunriseMin": null,
+     "sunsetMin": null,
+     "daylightMin": 1440
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 165.7,
+     "sunsetMin": 1247.7,
+     "daylightMin": 1082
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 297.7,
+     "sunsetMin": 1098.7,
+     "daylightMin": 801
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 415.8,
+     "sunsetMin": 962.4,
+     "daylightMin": 546.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 566.7,
+     "sunsetMin": 809.8,
+     "daylightMin": 243
+    },
+    {
+     "state": "polar_night",
+     "sunriseMin": null,
+     "sunsetMin": null,
+     "daylightMin": 0
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "country": "Japan",
+   "countryCode": "JP",
+   "region": "Tokyo",
+   "continent": "Asia",
+   "lat": 35.6762,
+   "lon": 139.6503,
+   "timeZone": "Asia/Tokyo",
+   "stdOffsetMinutes": 540,
+   "coastal": true,
+   "elevationM": 37,
+   "gridLat": 35.75,
+   "gridLon": 139.75,
+   "tempC": [
+    4.58,
+    5.41,
+    8.83,
+    13.85,
+    18.57,
+    21.83,
+    25.62,
+    27.04,
+    23.53,
+    17.98,
+    12.4,
+    7.19
+   ],
+   "windKmh": [
+    12.06,
+    12.66,
+    13.49,
+    13.8,
+    13.09,
+    11.39,
+    11.7,
+    11.43,
+    11.73,
+    11.24,
+    10.39,
+    11.1
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 410.6,
+     "sunsetMin": 1011.2,
+     "daylightMin": 600.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 388.6,
+     "sunsetMin": 1043,
+     "daylightMin": 654.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 352.6,
+     "sunsetMin": 1068.6,
+     "daylightMin": 716.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 309.1,
+     "sunsetMin": 1094.4,
+     "daylightMin": 785.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 276.6,
+     "sunsetMin": 1119.4,
+     "daylightMin": 842.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 265.1,
+     "sunsetMin": 1138.8,
+     "daylightMin": 873.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 276.9,
+     "sunsetMin": 1137.6,
+     "daylightMin": 860.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 300.1,
+     "sunsetMin": 1111.2,
+     "daylightMin": 811
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 323.8,
+     "sunsetMin": 1069,
+     "daylightMin": 745.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 347.6,
+     "sunsetMin": 1026.3,
+     "daylightMin": 678.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 376.9,
+     "sunsetMin": 994.6,
+     "daylightMin": 617.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 403.6,
+     "sunsetMin": 989.3,
+     "daylightMin": 585.7
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "country": "India",
+   "countryCode": "IN",
+   "region": "Maharashtra",
+   "continent": "Asia",
+   "lat": 19.076,
+   "lon": 72.8777,
+   "timeZone": "Asia/Kolkata",
+   "stdOffsetMinutes": 330,
+   "coastal": true,
+   "elevationM": 6,
+   "gridLat": 19,
+   "gridLon": 73,
+   "tempC": [
+    23.61,
+    24.59,
+    26.74,
+    28.29,
+    29.43,
+    28.42,
+    26.96,
+    26.59,
+    26.97,
+    27.82,
+    26.83,
+    24.72
+   ],
+   "windKmh": [
+    9.69,
+    9.51,
+    9.59,
+    9.65,
+    11.24,
+    15.5,
+    18.18,
+    15.94,
+    10.31,
+    7.61,
+    8.57,
+    9.07
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 434.7,
+     "sunsetMin": 1101.3,
+     "daylightMin": 666.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 426.8,
+     "sunsetMin": 1118.7,
+     "daylightMin": 691.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 406.8,
+     "sunsetMin": 1128.2,
+     "daylightMin": 721.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 381.3,
+     "sunsetMin": 1136,
+     "daylightMin": 754.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 363.9,
+     "sunsetMin": 1146,
+     "daylightMin": 782
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 360.8,
+     "sunsetMin": 1157.3,
+     "daylightMin": 796.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 369.3,
+     "sunsetMin": 1159.5,
+     "daylightMin": 790.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 379.5,
+     "sunsetMin": 1146.2,
+     "daylightMin": 766.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 386.1,
+     "sunsetMin": 1121,
+     "daylightMin": 734.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 392.6,
+     "sunsetMin": 1095.6,
+     "daylightMin": 703
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 405.8,
+     "sunsetMin": 1080.1,
+     "daylightMin": 674.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 423.9,
+     "sunsetMin": 1083.4,
+     "daylightMin": 659.5
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "country": "Singapore",
+   "countryCode": "SG",
+   "region": "Singapore",
+   "continent": "Asia",
+   "lat": 1.3521,
+   "lon": 103.8198,
+   "timeZone": "Asia/Singapore",
+   "stdOffsetMinutes": 480,
+   "coastal": true,
+   "elevationM": 46,
+   "gridLat": 1.5,
+   "gridLon": 103.75,
+   "tempC": [
+    25.97,
+    26.36,
+    26.81,
+    27.18,
+    27.48,
+    27.37,
+    27,
+    26.89,
+    26.85,
+    26.78,
+    26.37,
+    26.05
+   ],
+   "windKmh": [
+    11.68,
+    11.27,
+    8.18,
+    6.01,
+    6.67,
+    7.91,
+    9,
+    8.99,
+    8.04,
+    7.1,
+    7.17,
+    9.86
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 432.5,
+     "sunsetMin": 1155.7,
+     "daylightMin": 723.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 436.7,
+     "sunsetMin": 1161.1,
+     "daylightMin": 724.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 430.6,
+     "sunsetMin": 1156.7,
+     "daylightMin": 726.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 420.5,
+     "sunsetMin": 1149,
+     "daylightMin": 728.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 415.7,
+     "sunsetMin": 1146.5,
+     "daylightMin": 730.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 419.2,
+     "sunsetMin": 1151.2,
+     "daylightMin": 732
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 425,
+     "sunsetMin": 1156.4,
+     "daylightMin": 731.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 424.5,
+     "sunsetMin": 1153.9,
+     "daylightMin": 729.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 416.4,
+     "sunsetMin": 1143.5,
+     "daylightMin": 727.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 408,
+     "sunsetMin": 1133,
+     "daylightMin": 725
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 407.5,
+     "sunsetMin": 1131,
+     "daylightMin": 723.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 418.4,
+     "sunsetMin": 1141.3,
+     "daylightMin": 722.8
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "dubai",
+   "name": "Dubai",
+   "country": "United Arab Emirates",
+   "countryCode": "AE",
+   "region": "Dubai",
+   "continent": "Asia",
+   "lat": 25.2048,
+   "lon": 55.2708,
+   "timeZone": "Asia/Dubai",
+   "stdOffsetMinutes": 240,
+   "coastal": true,
+   "elevationM": 6,
+   "gridLat": 25,
+   "gridLon": 55.25,
+   "tempC": [
+    19.48,
+    20.78,
+    23.45,
+    27.75,
+    31.97,
+    34.22,
+    36.05,
+    36.2,
+    33.62,
+    29.99,
+    25.51,
+    21.44
+   ],
+   "windKmh": [
+    12.39,
+    13.52,
+    14.15,
+    13.83,
+    14.32,
+    13.45,
+    13.31,
+    12.86,
+    11.85,
+    10.97,
+    11.36,
+    11.44
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 426.1,
+     "sunsetMin": 1070.8,
+     "daylightMin": 644.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 413.5,
+     "sunsetMin": 1092.9,
+     "daylightMin": 679.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 388.1,
+     "sunsetMin": 1107.8,
+     "daylightMin": 719.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 356.6,
+     "sunsetMin": 1121.6,
+     "daylightMin": 765
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 334.3,
+     "sunsetMin": 1136.6,
+     "daylightMin": 802.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 328.5,
+     "sunsetMin": 1150.5,
+     "daylightMin": 822
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 338.1,
+     "sunsetMin": 1151.5,
+     "daylightMin": 813.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 352.6,
+     "sunsetMin": 1133.8,
+     "daylightMin": 781.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 364.9,
+     "sunsetMin": 1103,
+     "daylightMin": 738.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 377.2,
+     "sunsetMin": 1071.8,
+     "daylightMin": 694.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 395.8,
+     "sunsetMin": 1051,
+     "daylightMin": 655.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 416.6,
+     "sunsetMin": 1051.5,
+     "daylightMin": 634.9
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "ulaanbaatar",
+   "name": "Ulaanbaatar",
+   "country": "Mongolia",
+   "countryCode": "MN",
+   "region": "Ulaanbaatar",
+   "continent": "Asia",
+   "lat": 47.8864,
+   "lon": 106.9057,
+   "timeZone": "Asia/Ulaanbaatar",
+   "stdOffsetMinutes": 480,
+   "coastal": false,
+   "elevationM": 1300,
+   "gridLat": 48,
+   "gridLon": 107,
+   "tempC": [
+    -21.37,
+    -16.58,
+    -6.96,
+    2.84,
+    9.86,
+    15.91,
+    18.49,
+    16.22,
+    9.43,
+    0.45,
+    -10.88,
+    -19.03
+   ],
+   "windKmh": [
+    7.14,
+    8.25,
+    10.14,
+    11.82,
+    11.84,
+    10.01,
+    8.82,
+    8.95,
+    9.7,
+    9.18,
+    8.01,
+    7.06
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 517,
+     "sunsetMin": 1046.9,
+     "daylightMin": 529.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 478.9,
+     "sunsetMin": 1094.8,
+     "daylightMin": 615.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 425.9,
+     "sunsetMin": 1137.5,
+     "daylightMin": 711.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 363.6,
+     "sunsetMin": 1182.2,
+     "daylightMin": 818.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 314.3,
+     "sunsetMin": 1224,
+     "daylightMin": 909.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 292.8,
+     "sunsetMin": 1253.1,
+     "daylightMin": 960.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 308.8,
+     "sunsetMin": 1247.3,
+     "daylightMin": 938.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 347.2,
+     "sunsetMin": 1205.7,
+     "daylightMin": 858.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 389.2,
+     "sunsetMin": 1145.1,
+     "daylightMin": 755.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 431.2,
+     "sunsetMin": 1084.3,
+     "daylightMin": 653.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 478.1,
+     "sunsetMin": 1035.3,
+     "daylightMin": 557.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 514.9,
+     "sunsetMin": 1020,
+     "daylightMin": 505.1
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "kathmandu",
+   "name": "Kathmandu",
+   "country": "Nepal",
+   "countryCode": "NP",
+   "region": "Bagmati",
+   "continent": "Asia",
+   "lat": 27.7172,
+   "lon": 85.324,
+   "timeZone": "Asia/Kathmandu",
+   "stdOffsetMinutes": 345,
+   "coastal": false,
+   "elevationM": 1301,
+   "gridLat": 27.75,
+   "gridLon": 85.25,
+   "tempC": [
+    10.81,
+    13.29,
+    16.98,
+    20.22,
+    21.81,
+    23.36,
+    23.52,
+    23.52,
+    22.61,
+    19.66,
+    15.69,
+    12.29
+   ],
+   "windKmh": [
+    3.48,
+    3.87,
+    4.34,
+    4.53,
+    3.95,
+    3.42,
+    3.22,
+    3.02,
+    3.02,
+    3.21,
+    3.29,
+    3.31
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 415.7,
+     "sunsetMin": 1050.7,
+     "daylightMin": 634.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 401.1,
+     "sunsetMin": 1074.9,
+     "daylightMin": 673.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 373.4,
+     "sunsetMin": 1092.2,
+     "daylightMin": 718.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 339.2,
+     "sunsetMin": 1108.7,
+     "daylightMin": 769.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 314.6,
+     "sunsetMin": 1125.8,
+     "daylightMin": 811.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 307.6,
+     "sunsetMin": 1140.9,
+     "daylightMin": 833.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 317.7,
+     "sunsetMin": 1141.5,
+     "daylightMin": 823.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 334.1,
+     "sunsetMin": 1121.9,
+     "daylightMin": 787.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 348.9,
+     "sunsetMin": 1088.6,
+     "daylightMin": 739.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 363.8,
+     "sunsetMin": 1054.8,
+     "daylightMin": 691
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 384.7,
+     "sunsetMin": 1031.6,
+     "daylightMin": 646.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 406.8,
+     "sunsetMin": 1030.9,
+     "daylightMin": 624.1
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "beijing",
+   "name": "Beijing",
+   "country": "China",
+   "countryCode": "CN",
+   "region": "Beijing",
+   "continent": "Asia",
+   "lat": 39.9042,
+   "lon": 116.4074,
+   "timeZone": "Asia/Shanghai",
+   "stdOffsetMinutes": 480,
+   "coastal": false,
+   "elevationM": 47,
+   "gridLat": 40,
+   "gridLon": 116.5,
+   "tempC": [
+    -3.65,
+    0.01,
+    6.72,
+    15.32,
+    22.22,
+    26.36,
+    27.59,
+    26.1,
+    21.02,
+    13.42,
+    4.05,
+    -2.21
+   ],
+   "windKmh": [
+    7.39,
+    7.9,
+    8.71,
+    9.57,
+    9.6,
+    7.95,
+    6.6,
+    5.99,
+    6.71,
+    7.3,
+    7.03,
+    7.32
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 454.2,
+     "sunsetMin": 1033.6,
+     "daylightMin": 579.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 427.4,
+     "sunsetMin": 1070.2,
+     "daylightMin": 642.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 386.2,
+     "sunsetMin": 1101,
+     "daylightMin": 714.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 337,
+     "sunsetMin": 1132.5,
+     "daylightMin": 795.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 299.6,
+     "sunsetMin": 1162.4,
+     "daylightMin": 862.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 285.3,
+     "sunsetMin": 1184.6,
+     "daylightMin": 899.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 298.3,
+     "sunsetMin": 1182,
+     "daylightMin": 883.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 325.9,
+     "sunsetMin": 1151.2,
+     "daylightMin": 825.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 355.1,
+     "sunsetMin": 1103.5,
+     "daylightMin": 748.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 384.5,
+     "sunsetMin": 1055.2,
+     "daylightMin": 670.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 419,
+     "sunsetMin": 1018.4,
+     "daylightMin": 599.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 448.6,
+     "sunsetMin": 1010.2,
+     "daylightMin": 561.6
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "sydney",
+   "name": "Sydney",
+   "country": "Australia",
+   "countryCode": "AU",
+   "region": "New South Wales",
+   "continent": "Oceania",
+   "lat": -33.8688,
+   "lon": 151.2093,
+   "timeZone": "Australia/Sydney",
+   "stdOffsetMinutes": 600,
+   "coastal": true,
+   "elevationM": 86,
+   "gridLat": -33.75,
+   "gridLon": 151,
+   "tempC": [
+    22.95,
+    22.45,
+    20.73,
+    17.61,
+    14.29,
+    11.96,
+    11.11,
+    12.38,
+    15.2,
+    17.65,
+    19.55,
+    21.4
+   ],
+   "windKmh": [
+    10.98,
+    10.62,
+    9.86,
+    9.14,
+    9.29,
+    10.02,
+    10.01,
+    10.8,
+    10.89,
+    10.71,
+    11.15,
+    11.04
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 299.7,
+     "sunsetMin": 1149,
+     "daylightMin": 849.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 330.2,
+     "sunsetMin": 1127.8,
+     "daylightMin": 797.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 354.2,
+     "sunsetMin": 1093.4,
+     "daylightMin": 739.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 377.6,
+     "sunsetMin": 1052.4,
+     "daylightMin": 674.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 400.1,
+     "sunsetMin": 1022.6,
+     "daylightMin": 622.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 418.2,
+     "sunsetMin": 1013,
+     "daylightMin": 594.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 418.1,
+     "sunsetMin": 1024.4,
+     "daylightMin": 606.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 394.3,
+     "sunsetMin": 1045.5,
+     "daylightMin": 651.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 354.8,
+     "sunsetMin": 1066.6,
+     "daylightMin": 711.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 314.1,
+     "sunsetMin": 1088.4,
+     "daylightMin": 774.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 283.6,
+     "sunsetMin": 1116.2,
+     "daylightMin": 832.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 278.4,
+     "sunsetMin": 1142.1,
+     "daylightMin": 863.6
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "perth",
+   "name": "Perth",
+   "country": "Australia",
+   "countryCode": "AU",
+   "region": "Western Australia",
+   "continent": "Oceania",
+   "lat": -31.9505,
+   "lon": 115.8605,
+   "timeZone": "Australia/Perth",
+   "stdOffsetMinutes": 480,
+   "coastal": true,
+   "elevationM": 19,
+   "gridLat": -32,
+   "gridLon": 115.75,
+   "tempC": [
+    23.82,
+    24.09,
+    22.66,
+    19.89,
+    16.92,
+    14.83,
+    13.95,
+    14.2,
+    15.08,
+    17.15,
+    19.74,
+    22.1
+   ],
+   "windKmh": [
+    20.54,
+    19.73,
+    18.28,
+    15.83,
+    15.84,
+    16.87,
+    17.2,
+    16.96,
+    17.51,
+    17.95,
+    19.41,
+    20.47
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 325.7,
+     "sunsetMin": 1165.9,
+     "daylightMin": 840.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 354.3,
+     "sunsetMin": 1146.6,
+     "daylightMin": 792.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 376.2,
+     "sunsetMin": 1114.2,
+     "daylightMin": 738
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 397.3,
+     "sunsetMin": 1075.5,
+     "daylightMin": 678.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 417.9,
+     "sunsetMin": 1047.7,
+     "daylightMin": 629.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 434.9,
+     "sunsetMin": 1039.1,
+     "daylightMin": 604.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 435.1,
+     "sunsetMin": 1050.2,
+     "daylightMin": 615
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 413,
+     "sunsetMin": 1069.6,
+     "daylightMin": 656.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 375.6,
+     "sunsetMin": 1088.5,
+     "daylightMin": 712.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 337.1,
+     "sunsetMin": 1108.1,
+     "daylightMin": 771
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 308.8,
+     "sunsetMin": 1133.8,
+     "daylightMin": 825.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 304.9,
+     "sunsetMin": 1158.5,
+     "daylightMin": 853.7
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "auckland",
+   "name": "Auckland",
+   "country": "New Zealand",
+   "countryCode": "NZ",
+   "region": "Auckland",
+   "continent": "Oceania",
+   "lat": -36.8485,
+   "lon": 174.7633,
+   "timeZone": "Pacific/Auckland",
+   "stdOffsetMinutes": 720,
+   "coastal": true,
+   "elevationM": 36,
+   "gridLat": -36.75,
+   "gridLon": 174.75,
+   "tempC": [
+    19.64,
+    20.22,
+    18.95,
+    17.03,
+    15.01,
+    13.03,
+    12.04,
+    12.2,
+    13.24,
+    14.54,
+    16.03,
+    18.16
+   ],
+   "windKmh": [
+    16.99,
+    16.08,
+    16.45,
+    16.1,
+    17.64,
+    18.37,
+    18.3,
+    18.16,
+    18.44,
+    19.64,
+    19.13,
+    17.78
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 318,
+     "sunsetMin": 1182.1,
+     "daylightMin": 864.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 351.7,
+     "sunsetMin": 1157.9,
+     "daylightMin": 806.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 379.1,
+     "sunsetMin": 1120.1,
+     "daylightMin": 741
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 406.2,
+     "sunsetMin": 1075.3,
+     "daylightMin": 669.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 432,
+     "sunsetMin": 1042.3,
+     "daylightMin": 610.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 451.9,
+     "sunsetMin": 1030.8,
+     "daylightMin": 578.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 451.1,
+     "sunsetMin": 1043,
+     "daylightMin": 591.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 424.6,
+     "sunsetMin": 1066.8,
+     "daylightMin": 642.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 381.5,
+     "sunsetMin": 1091.6,
+     "daylightMin": 710
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 337.1,
+     "sunsetMin": 1117,
+     "daylightMin": 779.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 303.1,
+     "sunsetMin": 1148.3,
+     "daylightMin": 845.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 295.9,
+     "sunsetMin": 1176.2,
+     "daylightMin": 880.3
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "adelaide",
+   "name": "Adelaide",
+   "country": "Australia",
+   "countryCode": "AU",
+   "region": "South Australia",
+   "continent": "Oceania",
+   "lat": -34.9285,
+   "lon": 138.6007,
+   "timeZone": "Australia/Adelaide",
+   "stdOffsetMinutes": 570,
+   "coastal": true,
+   "elevationM": 46,
+   "gridLat": -34.75,
+   "gridLon": 138.5,
+   "tempC": [
+    21.81,
+    21.89,
+    19.93,
+    17.35,
+    14.51,
+    12.2,
+    11.37,
+    11.77,
+    13.51,
+    15.67,
+    18.12,
+    19.99
+   ],
+   "windKmh": [
+    16.97,
+    16.36,
+    15.53,
+    14.52,
+    14.81,
+    15.82,
+    16.48,
+    16.99,
+    17.06,
+    17.21,
+    16.95,
+    17.09
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 317.6,
+     "sunsetMin": 1171.9,
+     "daylightMin": 854.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 349.2,
+     "sunsetMin": 1149.7,
+     "daylightMin": 800.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 374.4,
+     "sunsetMin": 1114.1,
+     "daylightMin": 739.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 399.1,
+     "sunsetMin": 1071.8,
+     "daylightMin": 672.7
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 422.7,
+     "sunsetMin": 1040.9,
+     "daylightMin": 618.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 441.4,
+     "sunsetMin": 1030.7,
+     "daylightMin": 589.2
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 441,
+     "sunsetMin": 1042.4,
+     "daylightMin": 601.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 416.3,
+     "sunsetMin": 1064.4,
+     "daylightMin": 648.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 375.5,
+     "sunsetMin": 1086.8,
+     "daylightMin": 711.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 333.5,
+     "sunsetMin": 1109.9,
+     "daylightMin": 776.4
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 301.8,
+     "sunsetMin": 1138.9,
+     "daylightMin": 837.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 296,
+     "sunsetMin": 1165.4,
+     "daylightMin": 869.4
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  },
+  {
+   "id": "suva",
+   "name": "Suva",
+   "country": "Fiji",
+   "countryCode": "FJ",
+   "region": "Central",
+   "continent": "Oceania",
+   "lat": -18.1416,
+   "lon": 178.4419,
+   "timeZone": "Pacific/Fiji",
+   "stdOffsetMinutes": 720,
+   "coastal": true,
+   "elevationM": 56,
+   "gridLat": -18,
+   "gridLon": 178.5,
+   "tempC": [
+    26.09,
+    26.37,
+    26.32,
+    25.73,
+    24.67,
+    23.97,
+    23.13,
+    22.93,
+    23.2,
+    23.82,
+    24.72,
+    25.55
+   ],
+   "windKmh": [
+    13.48,
+    12.57,
+    12.41,
+    14.35,
+    15.53,
+    16.54,
+    16.96,
+    16.87,
+    16.54,
+    16.59,
+    14.8,
+    14.97
+   ],
+   "solar": [
+    {
+     "state": "normal",
+     "sunriseMin": 342.5,
+     "sunsetMin": 1128.4,
+     "daylightMin": 785.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 359.8,
+     "sunsetMin": 1120.7,
+     "daylightMin": 761
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 368.8,
+     "sunsetMin": 1101.3,
+     "daylightMin": 732.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 375.6,
+     "sunsetMin": 1076.8,
+     "daylightMin": 701.1
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 384.5,
+     "sunsetMin": 1060.5,
+     "daylightMin": 676
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 395.2,
+     "sunsetMin": 1058.1,
+     "daylightMin": 662.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 398.1,
+     "sunsetMin": 1066.4,
+     "daylightMin": 668.3
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 386.1,
+     "sunsetMin": 1075.7,
+     "daylightMin": 689.6
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 362.2,
+     "sunsetMin": 1081.1,
+     "daylightMin": 718.9
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 337.4,
+     "sunsetMin": 1086.9,
+     "daylightMin": 749.5
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 321.9,
+     "sunsetMin": 1099.8,
+     "daylightMin": 777.8
+    },
+    {
+     "state": "normal",
+     "sunriseMin": 324.9,
+     "sunsetMin": 1117.6,
+     "daylightMin": 792.8
+    }
+   ],
+   "coverage": {
+    "tempValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "windValidYears": [
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "excludedMonthYears": 0,
+    "rejectedDailyValues": 0
+   }
+  }
+ ]
+}

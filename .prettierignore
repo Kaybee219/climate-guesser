@@ -1,0 +1,9 @@
+.next
+node_modules
+public/data
+data/raw
+src/server/data
+package-lock.json
+test-results
+playwright-report
+.data
